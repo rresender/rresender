@@ -35,6 +35,5 @@ I have been fixing things since I was a teenager. I started as an electrician, t
 ## Elsewhere
 
 - [LinkedIn](https://www.linkedin.com/in/renato-r-resende)
-- resenderr@gmail.com
 
 *Opinions here are my own.*
